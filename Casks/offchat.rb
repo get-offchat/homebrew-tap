@@ -2,25 +2,25 @@
 cask "offchat" do
   binary "offchat", target: "offchat-askpass"
 
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      sha256 "c854b880faa2b0a17ea5d1205712d0c15c13770c940a89d71410aa487d0a19f2"
+      sha256 "ba4d58ee22db1fff6bc1104f38c09b8fba584c3e9cbf4f757a45879f08084326"
       url "https://github.com/get-offchat/offchat/releases/download/v#{version}/offchat_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "529fd29d55d44f4a0ccf1ad3c0f79cdd27042207fe689859b18bd49058a9bab1"
+      sha256 "e968c80427c7a7b23328712683bc36903af1f2b9d22bbbb958c6c711a4926ef1"
       url "https://github.com/get-offchat/offchat/releases/download/v#{version}/offchat_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "b814403417fca3b6b7cafd57895c0fe5f17fff167d22eda0e7d14210963c6c7d"
+      sha256 "9cf89988ef3e301649a8dfafc36d1e14b4891304645b2880168dbcb0e4220fe8"
       url "https://github.com/get-offchat/offchat/releases/download/v#{version}/offchat_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b6b0e9d2fa3d60a5b3fb2951bca31514a01950f48492d613cbac3e827ea500ae"
+      sha256 "2eefac2a688d84c784975f7c68b88557bde4e9e13ac658d1d107f5744111d461"
       url "https://github.com/get-offchat/offchat/releases/download/v#{version}/offchat_#{version}_linux_amd64.tar.gz"
     end
   end
